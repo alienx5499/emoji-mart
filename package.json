@@ -36,6 +36,9 @@
     "trailingComma": "all",
     "arrowParens": "always"
   },
+  "resolutions": {
+    "@parcel/watcher": "^2.5.1"
+  },
   "engines": {
     "yarn": ">=1"
   }
